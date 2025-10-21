@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "ClinicaWebApp\\ClinicaWebApp.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ClinicaAPI\\ClinicaAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
